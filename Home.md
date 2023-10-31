@@ -1,5 +1,7 @@
 Welcome to the Huawei-WMI wiki!
 
+Join our Slack workspace [here](https://join.slack.com/t/slack-p3d4843/shared_invite/zt-266mn7bgk-tt49jNZZ~DHYribN4tpL0A)
+
 Here is a list of tested devices with their respective ACPI tables.
 
 Note: not all links work, some files are missing.
